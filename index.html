@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Леггинсы-лосины на Uzum — стоит ли заходить · инвест-заметка</title>
+<style>  :root{
+    --paper:#f4f6f5; --surface:#ffffff; --surface-2:#fbfcfb;
+    --ink:#15181c; --muted:#5b646b; --faint:#8b939a; --line:#e3e6e5;
+    --accent:#0f766e; --accent-ink:#0a534d; --accent-soft:#d8ebe7;
+    --good:#15803d; --good-bg:#e5f2e8; --warn:#b45309; --warn-bg:#f7ecd8;
+    --bad:#b91c1c; --bad-bg:#f6e0df;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+    --wrap:860px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --paper:#0f1214; --surface:#171b1e; --surface-2:#12161a;
+      --ink:#e9edee; --muted:#9aa4ab; --faint:#6b757c; --line:#262c30;
+      --accent:#2dd4bf; --accent-ink:#7ee7d8; --accent-soft:#123a35;
+      --good:#4ade80; --good-bg:#12241a; --warn:#fbbf24; --warn-bg:#2a2110;
+      --bad:#f87171; --bad-bg:#2a1514;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0f1214; --surface:#171b1e; --surface-2:#12161a;
+    --ink:#e9edee; --muted:#9aa4ab; --faint:#6b757c; --line:#262c30;
+    --accent:#2dd4bf; --accent-ink:#7ee7d8; --accent-soft:#123a35;
+    --good:#4ade80; --good-bg:#12241a; --warn:#fbbf24; --warn-bg:#2a2110;
+    --bad:#f87171; --bad-bg:#2a1514;
+  }
+  :root[data-theme="light"]{
+    --paper:#f4f6f5; --surface:#ffffff; --surface-2:#fbfcfb;
+    --ink:#15181c; --muted:#5b646b; --faint:#8b939a; --line:#e3e6e5;
+    --accent:#0f766e; --accent-ink:#0a534d; --accent-soft:#d8ebe7;
+    --good:#15803d; --good-bg:#e5f2e8; --warn:#b45309; --warn-bg:#f7ecd8;
+    --bad:#b91c1c; --bad-bg:#f6e0df;
+  }
+  *{box-sizing:border-box}
+  body{margin:0}
+  .doc{font-family:var(--sans);color:var(--ink);background:var(--paper);
+    line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 20px 96px}
+  .col{max-width:var(--wrap);margin:0 auto}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+  .masthead{border-bottom:2px solid var(--ink);padding:40px 0 18px;margin-bottom:8px}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent-ink);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  h1{font-size:34px;line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:14px 0 8px;text-wrap:balance}
+  .dek{font-size:17px;color:var(--muted);max-width:62ch;margin:0}
+  .meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--faint);font-family:var(--mono)}
+
+  h2{font-size:13px;font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent-ink);margin:0 0 16px;padding-top:8px}
+  section{padding:36px 0;border-bottom:1px solid var(--line)}
+  h3{font-size:20px;font-weight:650;letter-spacing:-.01em;margin:0 0 6px}
+  p{margin:0 0 12px;max-width:66ch}
+  a.src{color:inherit;text-decoration:none;border-bottom:1px dotted var(--accent);
+    white-space:nowrap;transition:background .12s}
+  a.src::after{content:"\2197";font-size:.72em;vertical-align:.35em;color:var(--accent);margin-left:1px}
+  a.src:hover{background:var(--accent-soft)}
+  strong{font-weight:650}
+
+  .verdict{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--warn);
+    border-radius:12px;padding:22px 24px;display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+  .verdict .badge{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--warn);background:var(--warn-bg);padding:5px 11px;border-radius:20px;white-space:nowrap}
+  .verdict-good{border-left-color:var(--good)}
+  .verdict-good .badge{color:var(--good);background:var(--good-bg)}
+  .verdict-warn{border-left-color:var(--warn)}
+  .verdict-warn .badge{color:var(--warn);background:var(--warn-bg)}
+  .verdict-bad{border-left-color:var(--bad)}
+  .verdict-bad .badge{color:var(--bad);background:var(--bad-bg)}
+  .verdict .vtext{flex:1;min-width:260px}
+  .verdict h3{margin:0 0 6px;font-size:19px}
+  .verdict p{margin:0;color:var(--muted);font-size:15px}
+
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}}
+  .kpi{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:16px 16px 14px}
+  .kpi .lbl{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .kpi .big{font-family:var(--mono);font-size:23px;font-weight:600;letter-spacing:-.01em}
+  .kpi .sub{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:3px}
+  .kpi .sub.dn{color:var(--bad)}
+  .kpi .sub.up{color:var(--good)}
+
+  .dims{display:flex;flex-direction:column;gap:2px;margin-top:6px}
+  .dim{display:grid;grid-template-columns:14px 210px 1fr;gap:12px;align-items:start;
+    padding:11px 0;border-top:1px solid var(--line)}
+  .dim:first-child{border-top:none}
+  .sdot{width:11px;height:11px;border-radius:50%;margin-top:5px}
+  .sdot.g{background:var(--good)} .sdot.a{background:var(--warn)} .sdot.r{background:var(--bad)}
+  .dim .dname{font-weight:600;font-size:14.5px}
+  .dim .dnote{color:var(--muted);font-size:14px}
+  @media(max-width:620px){.dim{grid-template-columns:14px 1fr}.dim .dnote{grid-column:2}}
+
+  .tw{overflow-x:auto;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+  th,td{text-align:right;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+  th:first-child,td:first-child{text-align:left;white-space:normal}
+  thead th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;background:var(--surface-2)}
+  tbody tr:last-child td{border-bottom:none}
+  td.n,th.n{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  tr.lead td{background:var(--accent-soft)}
+  .rev{font-family:var(--mono);color:var(--accent-ink);font-weight:600}
+
+  .finds{display:flex;flex-direction:column;gap:14px}
+  .find{display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:start}
+  .find .fn{font-family:var(--mono);font-size:15px;color:var(--accent);font-weight:600;padding-top:1px}
+  .find .ft{font-weight:650;font-size:15.5px;margin-bottom:2px}
+  .find p{margin:0;color:var(--muted);font-size:14.5px}
+
+  .pl th.n,.pl td.n{min-width:104px}
+  td.pos{color:var(--good);font-weight:600} td.neg{color:var(--bad);font-weight:600}
+  .pct{color:var(--faint);font-size:12px}
+
+  .calc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:6px}
+  .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media(max-width:640px){.calc-grid{grid-template-columns:1fr}}
+  .inputs{display:flex;flex-direction:column;gap:14px}
+  .field{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+  .field label{font-size:13.5px;color:var(--muted)}
+  .field .unit{font-family:var(--mono);font-size:11px;color:var(--faint)}
+  .field input{font-family:var(--mono);font-size:15px;width:112px;text-align:right;
+    padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);color:var(--ink)}
+  .field input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .outs{display:flex;flex-direction:column;gap:12px;justify-content:center;
+    border-left:1px solid var(--line);padding-left:26px}
+  @media(max-width:640px){.outs{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:18px}}
+  .out{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .out .ol{font-size:13.5px;color:var(--muted)}
+  .out .ov{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+  .out.hero .ov{font-size:27px}
+  .calc-note{font-size:12.5px;color:var(--faint);margin:16px 0 0;font-family:var(--mono);line-height:1.5}
+
+  .heat td.c{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:600;text-align:center;color:#0c0f12}
+  .heat td.hg{background:var(--good)} .heat td.ha{background:var(--warn)} .heat td.hr{background:var(--bad)}
+  .heat th{text-align:center} .heat th:first-child,.heat td:first-child{text-align:left;color:var(--ink)}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:var(--muted);font-family:var(--mono)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+
+  .call{background:var(--surface-2);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-top:16px}
+  .call .ct{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}
+  li{margin-bottom:7px}
+
+  .srclist{display:flex;flex-direction:column;gap:0}
+  .srcrow{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
+    padding:13px 0;border-top:1px solid var(--line)}
+  .srcrow:first-child{border-top:none}
+  .srcrow .sl{font-size:14.5px}
+  .srcrow .sl small{display:block;color:var(--faint);font-size:12.5px;font-family:var(--mono);margin-top:2px}
+  .srcrow a{font-family:var(--mono);font-size:12.5px;color:var(--accent-ink);text-decoration:none;
+    border:1px solid var(--line);padding:6px 12px;border-radius:20px;white-space:nowrap}
+  .srcrow a:hover{background:var(--accent-soft);border-color:var(--accent)}
+  .foot{padding-top:26px;color:var(--faint);font-size:12.5px;font-family:var(--mono);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="doc"><div class="col">
+<header class="masthead">
+    <div class="kicker"><span class="dot"></span> Uzum · ниша «женские леггинсы-лосины» · инвест-заметка</div>
+    <h1>Стоит ли заходить в женские леггинсы-лосины — и где здесь на самом деле деньги</h1>
+    <p class="dek">Разбор ниши «женская одежда → брюки → леггинсы и лосины» на Uzum Market: ёмкость, сезонность, конкуренты, поисковый спрос и юнит-экономика. Целевая ниша мелкая ($6,2k/мес летом), но рядом лежит родственная ниша в 7,6× крупнее — спортивные леггинсы ($46,9k). Каждая цифра кликается в источник ZoomSelling.</p>
+    <div class="meta"><span>Снимок: 14.07.2026 · период 30 дней</span> <span>Курс: 11 950 сум / $1</span> <span>Данные: ZoomSelling Seller+</span></div>
+  </header>
+<section><div class="verdict verdict-warn">
+    <span class="badge">Вердикт · точечно / сезонно</span>
+    <div class="vtext"><h3>Мелкая сезонная ниша с зимним пиком. Точечно — не основная круглогодичная ставка.</h3><p>Целевая «леггинсы-лосины» — <strong>мелкий рынок ($6,2k/мес летом)</strong> с гигантским <strong>зимним пиком (январь ×3 к лету)</strong> и ростом <strong>+38% год к году</strong>. Продажи концентрируются в дешёвом сегменте ₩42–70K — <strong>капкан фикс-сборов</strong> (маржа ~10% на моде ₩42K); здоровые 29% появляются только в спорт/бесшовных ₩100K+. Лидеры молодые (53 дня уже в топе), review-моата нет — верх достижим свежей карточкой под узбекский ключ. Но главное: рядом лежит <strong>ниша в 7,6× крупнее — «спортивные леггинсы» ($46,9k/мес)</strong>. Если цель — леггинсы как товар, заходить туда, а не в casual-лосины.</p></div>
+  </div></section>
+<section><h2>Рынок ниши · женские леггинсы-лосины · 30 дней</h2>
+    <div class="kpis"><div class="kpi"><div class="lbl">Ёмкость (лето)</div><div class="big">73,9M</div><div class="sub">сум/мес · пик янв 237M</div></div><div class="kpi"><div class="lbl">Тренд г/г</div><div class="big">+38%</div><div class="sub up">июнь &#x27;25 → &#x27;26</div></div><div class="kpi"><div class="lbl">Медиана цены</div><div class="big">120 000</div><div class="sub">листинг · продажи ~₩55–70K</div></div><div class="kpi"><div class="lbl">Оборот</div><div class="big">234</div><div class="sub dn">дней (лето); 72 дн в пик</div></div></div>
+    <p style="margin-top:18px">Целевая ниша <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">«одежда → женская → брюки → леггинсы и лосины»</a> в 30-дневном окне — <strong>73,9M сум ≈ $6,2k/мес</strong>, 1 239 продаж, медиана листинга 120 000 сум. Но это <strong>летний пол</strong>: в январе ниша делала <strong>237,5M (×3,2)</strong> — товар зимний. Продавцов <strong>398</strong>, активных (с продажами) лишь <strong>21% ≈ 84</strong>; карточек <strong>702</strong>, продаётся <strong>46%</strong>. Важнейший контекст: соседняя ниша <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">«спортивные леггинсы»</a> — <strong>560,5M/мес ≈ $46,9k, в 7,6× крупнее</strong> целевой.</p>
+    <div class="dims" style="margin-top:22px"><div class="dim"><span class="sdot a"></span><span class="dname">Ёмкость рынка</span><span class="dnote">мелкая: летом ~$6,2k, зимний пик ~$19,9k; H1&#x27;26 ≈ $57,8k. Растёт +38% г/г</span></div><div class="dim"><span class="sdot g"></span><span class="dname">Порог входа по капиталу</span><span class="dnote">низкий: текстиль-трикотаж, лёгкая логистика, дешёвый landed</span></div><div class="dim"><span class="sdot a"></span><span class="dname">Конкуренция</span><span class="dnote">топ-1 селлер 18%, топ-3 32%; топ-карточка 8,5%, лидеры молодые (53 дня), моата нет</span></div><div class="dim"><span class="sdot r"></span><span class="dname">Маржа commodity ₩42K</span><span class="dnote">~10%: 48% штук в бэнде &lt;50K — капкан фикс-сборов на низком чеке</span></div><div class="dim"><span class="sdot g"></span><span class="dname">Маржа спорт/бесшовные ₩100K+</span><span class="dnote">~29%: здоровая, но по штукам тоньше (спорт-фитнес сегмент)</span></div><div class="dim"><span class="sdot a"></span><span class="dname">Щель спроса</span><span class="dnote">узб. ключ «lasinalar» коэфф. спроса 20 (открыт), но нет доминантного нишевого ключа</span></div><div class="dim"><span class="sdot r"></span><span class="dname">Сезонность</span><span class="dnote">жёсткая: пик январь ×3 к лету, оборот вне сезона 234 дн — капитал стоит</span></div></div>
+  </section>
+<section><h2>Динамика рынка · с начала года</h2>
+    <h3>Зимний пик в январе, спад к лету — но год к году ниша растёт</h3>
+    <p>Выручка ниши по календарным месяцам — реальные данные <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">ZoomSelling → Ниши</a> (помесячные пресеты периода). За <strong>янв–июн 2026 — 691,3M сум (≈ $57,8k) и 8 768 продаж</strong>. Январь дал пик <strong>237,5M</strong> (тёплые/утеплённые лосины в холода), после чего рынок сполз к летнему полу ~70M. При этом июнь год к году вырос: <strong>50,5M → 69,9M (+38%)</strong> — 30-дневное «−12%» это сезонный сход с весны, а не спад ниши.</p>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 344" width="100%" role="img" style="min-width:600px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Помесячная выручка ниши</title>
+<line x1="60" y1="300" x2="820" y2="300" stroke="var(--ink)"/>
+<text x="52" y="304" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">0</text>
+<line x1="60" y1="240" x2="820" y2="240" stroke="var(--line)"/>
+<text x="52" y="244" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">62,5</text>
+<line x1="60" y1="180" x2="820" y2="180" stroke="var(--line)"/>
+<text x="52" y="184" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">125</text>
+<line x1="60" y1="120" x2="820" y2="120" stroke="var(--line)"/>
+<text x="52" y="124" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">187,5</text>
+<line x1="60" y1="60" x2="820" y2="60" stroke="var(--line)"/>
+<text x="52" y="64" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">250</text>
+<rect x="82.3" y="72.0" width="64.1" height="228.0" rx="2" fill="var(--accent)"/>
+<text x="114.3" y="66.0" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--accent-ink)">237</text>
+<text x="114.3" y="40" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">пик · зима</text>
+<text x="114.3" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">Янв</text>
+<rect x="190.8" y="198.7" width="64.1" height="101.3" rx="2" fill="var(--accent)"/>
+<text x="222.9" y="192.7" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">106</text>
+<text x="222.9" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--muted)">Фев</text>
+<rect x="299.4" y="197.7" width="64.1" height="102.3" rx="2" fill="var(--accent)"/>
+<text x="331.4" y="191.7" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">107</text>
+<text x="331.4" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--muted)">Мар</text>
+<rect x="408.0" y="211.2" width="64.1" height="88.8" rx="2" fill="var(--accent)"/>
+<text x="440.0" y="205.2" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">93</text>
+<text x="440.0" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--muted)">Апр</text>
+<rect x="516.5" y="223.9" width="64.1" height="76.1" rx="2" fill="var(--accent)"/>
+<text x="548.6" y="217.9" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">79</text>
+<text x="548.6" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--muted)">Май</text>
+<rect x="625.1" y="232.9" width="64.1" height="67.1" rx="2" fill="var(--accent)"/>
+<text x="657.1" y="226.9" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">70</text>
+<text x="657.1" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--muted)">Июн</text>
+<rect x="733.7" y="229.1" width="64.1" height="70.9" rx="2" fill="var(--accent)" opacity="0.45"/>
+<text x="765.7" y="223.1" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--faint)">74</text>
+<text x="765.7" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--faint)">Июл*</text>
+<text x="765.7" y="336" text-anchor="middle" font-size="10" font-family="var(--mono)" fill="var(--good)">+38% г/г</text>
+</svg></div>
+    <div class="legend" style="margin-top:4px"><span><i style="background:var(--accent)"></i> выручка ниши, млн сум/мес (реальные данные)</span></div>
+    <div class="tw"><table class="pl"><thead><tr><th>Месяц</th><th class="n">Выручка</th><th class="n">Продажи, шт</th><th class="n">Δ мес</th></tr></thead><tbody><tr class="lead"><td>Январь (пик)</td><td class="n">237,5M</td><td class="n">2 281</td><td class="n pos">пик</td></tr><tr><td>Февраль</td><td class="n">105,5M</td><td class="n">1 176</td><td class="n neg">−56%</td></tr><tr><td>Март</td><td class="n">106,6M</td><td class="n">1 463</td><td class="n ">+1%</td></tr><tr><td>Апрель</td><td class="n">92,5M</td><td class="n">1 468</td><td class="n neg">−13%</td></tr><tr><td>Май</td><td class="n">79,3M</td><td class="n">1 242</td><td class="n neg">−14%</td></tr><tr><td>Июнь</td><td class="n">69,9M</td><td class="n">1 138</td><td class="n neg">−12%</td></tr><tr class="lead"><td>Итого янв–июн</td><td class="n">691,3M</td><td class="n">8 768</td><td class="n ">—</td></tr><tr><td>Июль (30 дн)*</td><td class="n">73,9M</td><td class="n">1 239</td><td class="n pos">+6%</td></tr></tbody></table></div>
+    <p style="margin-top:10px;font-size:12.5px;color:var(--faint)">* Июль — скользящие последние 30 дней, не полный календарный месяц. Δ мес — к предыдущему периоду. YoY-якоря: июнь &#x27;25 50,5M → &#x27;26 69,9M (+38%); май &#x27;25 74,6M → &#x27;26 79,3M (+6%).</p>
+    <div class="call"><div class="ct">Как читать</div><p style="margin:0;color:var(--muted);font-size:14.5px">Профиль — <strong>зимний товар</strong>: январь ×3,2 к летнему полу, оборот в пик ускоряется до 72 дней против 234 летом (капитал вне сезона стоит). Год к году ниша растёт (+38% по июню), но абсолют мелкий. Вывод для запуска: если заходить, то <strong>разгонять карточки к зимнему пику (окт–дек)</strong> под утеплённые/спортивные лосины, а не входить в летний штиль.</p></div>
+  </section>
+<section><h2>Конкуренты · кто и на чём</h2>
+    <p>Топ-карточки ниши за 30 дней — <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">ZoomSelling → Подбор товаров → по карточкам</a>. Характерно: лидеры — <strong>молодые карточки (50–76 дней на Uzum)</strong> с малым числом отзывов, дешёвые капри-лосины ₩42–46K. Единственная дорогая карточка в топе — спортивные лосины для фитнеса (₩101K).</p>
+    <div class="tw"><table><thead><tr><th>Товар (карточка)</th><th class="n">Цена, сум</th><th class="n">Отзывы</th><th class="n">Выручка/мес</th></tr></thead><tbody><tr class="lead"><td><strong>Женские бамбуковые капри-лосины 42-50, чёрные</strong> — kalgotka_lasina (53 дня на Uzum)</td><td class="n">41 677</td><td class="n">21</td><td class="n rev">6,29M</td></tr><tr><td>Бесшовные чёрные капри-лосины 42-50 — kalgotka_lasina</td><td class="n">42 677</td><td class="n">14</td><td class="n">5,28M</td></tr><tr><td>Летние лосины в рубчик «Лапша» 46-52 — Orzu Store</td><td class="n">45 683</td><td class="n">32</td><td class="n">4,62M</td></tr><tr><td>Леггинсы х/б «лапша» 44-50, весна-лето — ruza</td><td class="n">58 885</td><td class="n">189</td><td class="n">3,08M</td></tr><tr><td>Леггинсы из хлопка для дома — I-TRICOT</td><td class="n">69 000</td><td class="n">43</td><td class="n">2,55M</td></tr><tr><td>Женские спортивные лосины для фитнеса в рубчик — Modista</td><td class="n">101 419</td><td class="n">150</td><td class="n">2,44M</td></tr></tbody></table></div>
+    <p style="margin-top:14px;font-size:13px;color:var(--faint)">Полный листинг — <a class="src" href="https://uzum.uz/ru/search?query=%D0%BB%D0%BE%D1%81%D0%B8%D0%BD%D1%8B%20%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B5">витрина «лосины женские» на Uzum</a> · табличный срез — <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">ZoomSelling → Подбор товаров</a>. Что продаётся: капри-лосины, бесшовные, фактура «рубчик/лапша», хлопок/бамбук, спорт-фитнес. Топ-карточка держит лишь <strong>8,5% ниши</strong> — «кита» нет.</p>
+  </section>
+<section><h2>Топ-карточки · моментум лидера</h2>
+    <h3>Лидеры молодые — верх достижим свежей карточкой, а не сдвигом «кита»</h3>
+    <p>В отличие от укоренённых ниш, здесь топ-карточка — <strong>молодая</strong> (53 дня на Uzum, 21 отзыв) и растёт <strong>+165% за месяц</strong> (%роста <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">ZoomSelling → Подбор товаров</a>). Оценка окон 30 дней: ≈ 58 → 155 продаж. Рынок вознаграждает свежие карточки — за 2 месяца новая карточка выходит в топ.</p>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 300" width="100%" role="img" style="min-width:520px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Моментум карточки-лидера по 30-дневным окнам</title>
+<line x1="60" y1="235" x2="820" y2="235" stroke="var(--ink)"/>
+<text x="52" y="239" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">0</text>
+<line x1="60" y1="142" x2="820" y2="142" stroke="var(--line)"/>
+<text x="52" y="146" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">100</text>
+<line x1="60" y1="50" x2="820" y2="50" stroke="var(--line)"/>
+<text x="52" y="54" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">200</text>
+<rect x="200" y="181.3" width="180" height="53.6" rx="2" fill="var(--accent)" opacity="0.5"/>
+<rect x="500" y="91.6" width="180" height="143.4" rx="2" fill="var(--accent)"/>
+<text x="290" y="173.3" text-anchor="middle" font-size="13" font-family="var(--mono)" fill="var(--muted)">58</text>
+<text x="590" y="83.6" text-anchor="middle" font-size="13.5" font-family="var(--mono)" fill="var(--accent-ink)">155</text>
+<text x="590" y="67.6" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--good)">+165%</text>
+<text x="290" y="255" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--muted)">предыдущие 30 дн</text>
+<text x="590" y="255" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--ink)">последние 30 дн</text>
+<text x="440" y="285" text-anchor="middle" font-size="11" font-family="var(--mono)" fill="var(--faint)">продажи топ-карточки, шт (окна ~30 дн, из реального %роста +165%)</text>
+</svg></div>
+    <p style="margin-top:6px">Текущее положение крупнейших карточек ниши (продажи за 30 дней, возраст «Дней на Uzum»):</p>
+    <div class="tw"><table class="pl"><thead><tr><th>Карточка</th><th class="n">Продаж/мес</th><th class="n">Выручка/мес</th><th>Тренд</th></tr></thead><tbody><tr class="lead"><td>Бамбуковые капри-лосины 42-50 — kalgotka_lasina</td><td class="n">155</td><td class="n">6,29M</td><td class="pos">+165% · 53 дня, растёт</td></tr><tr><td>Бесшовные капри-лосины — kalgotka_lasina</td><td class="n">126</td><td class="n">5,28M</td><td class="pos">+174% · 50 дней</td></tr><tr><td>Летние лосины «Лапша» — Orzu Store</td><td class="n">99</td><td class="n">4,62M</td><td class="">+50% · 76 дней</td></tr><tr><td>Спорт-лосины фитнес — Modista</td><td class="n">60</td><td class="n">2,44M</td><td class="">+24% · 448 дней (старая)</td></tr></tbody></table></div>
+    <div class="call"><div class="ct">Что это меняет в решении</div><p style="margin:0;color:var(--muted);font-size:14.5px">Ни одна карточка не «кит»: топ-1 = 8,5% ниши, лидеры моложе 3 месяцев, review-моат отсутствует (топ-2 по 14–21 отзыву). Свежие карточки растут +165…+214%. Значит стратегия — <strong>серия карточек в верхний ряд под узбекский ключ</strong>, а не вытеснение укоренённого лидера. Но помните: верхний ряд здесь — это дешёвые ₩42K-лосины (капкан по марже); свою карточку строить в спорт/бесшовных ₩100K+.</p></div>
+  </section>
+<section><h2>Распределение объёма · продавцы и цены</h2>
+    <h3>Умеренная концентрация; продажи — в дешёвом сегменте, деньги — там же, где капкан</h3>
+    <p>Как делится объём ниши (30 дней, 73,9M сум / 1 239 шт, данные <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_usw9zoa0cd">ZoomSelling → Селлеры</a> и <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_g4o1a65bfd">Ценовая сегментация</a>).</p>
+    <h3 style="font-size:16px;margin-top:22px">Топ-продавцы против остальных</h3>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 122" width="100%" role="img" style="min-width:600px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Доля топ-продавцов в нише</title>
+<rect x="40.0" y="45" width="140.2" height="46" fill="var(--accent)" opacity="1.0"/>
+<text x="110.1" y="37" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--accent-ink)">18,0%</text>
+<text x="110.1" y="108" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--muted)">YAKUBOV</text>
+<rect x="180.2" y="45" width="74.6" height="46" fill="var(--accent)" opacity="0.62"/>
+<text x="217.4" y="37" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">9,6%</text>
+<text x="217.4" y="108" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">MUSAB.</text>
+<rect x="254.7" y="45" width="34.7" height="46" fill="var(--accent)" opacity="0.38"/>
+<text x="272.1" y="37" text-anchor="middle" font-size="11.5" font-family="var(--mono)" fill="var(--muted)">4,5%</text>
+<text x="272.1" y="108" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="var(--faint)">YUSUP.</text>
+<rect x="289.4" y="45" width="530.6" height="46" fill="var(--muted)" opacity="0.25" stroke="var(--line)"/>
+<text x="554.7" y="72" text-anchor="middle" font-size="12.5" font-family="var(--mono)" fill="var(--muted)">Остальные ≈ 395 продавцов · 68,0%</text>
+</svg></div>
+    <div class="tw"><table class="pl"><thead><tr><th>Продавец (юрлицо)</th><th class="n">Выручка</th><th class="n">Доля ниши</th><th class="n">Продажи</th></tr></thead><tbody><tr class="lead"><td>ИП YAKUBOV OTABEK (текстиль)</td><td class="n">13,28M</td><td class="n">17,97%</td><td class="n">295</td></tr><tr><td>ИП MUSABAYEVA DILNOZA</td><td class="n">7,07M</td><td class="n">9,56%</td><td class="n">150</td></tr><tr><td>ИП YUSUPOVA RO&#x27;ZAXON</td><td class="n">3,29M</td><td class="n">4,45%</td><td class="n">57</td></tr><tr class="lead"><td>Топ-3 вместе</td><td class="n">23,6M</td><td class="n">31,98%</td><td class="n">502</td></tr><tr><td>Остальные ≈ 395 продавцов</td><td class="n">≈ 50,3M</td><td class="n">68,02%</td><td class="n">≈ 737</td></tr></tbody></table></div>
+    <h3 style="font-size:16px;margin-top:28px">Товары по ценовым сегментам</h3>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 342" width="100%" role="img" style="min-width:600px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Распределение выручки и штук по ценовым сегментам</title>
+<line x1="60" y1="300" x2="820" y2="300" stroke="var(--ink)"/>
+<text x="52" y="304" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">0%</text>
+<line x1="60" y1="235" x2="820" y2="235" stroke="var(--line)"/>
+<text x="52" y="239" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">12,5%</text>
+<line x1="60" y1="170" x2="820" y2="170" stroke="var(--line)"/>
+<text x="52" y="174" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">25%</text>
+<line x1="60" y1="105" x2="820" y2="105" stroke="var(--line)"/>
+<text x="52" y="109" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">37,5%</text>
+<line x1="60" y1="40" x2="820" y2="40" stroke="var(--line)"/>
+<text x="52" y="44" text-anchor="end" font-size="11" font-family="var(--mono)" fill="var(--faint)">50%</text>
+<rect x="94" y="124.8" width="38" height="175.2" fill="var(--accent)"/>
+<rect x="140" y="48.3" width="38" height="251.7" fill="#d4537e"/>
+<text x="113" y="118.8" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">34%</text>
+<text x="159" y="42.3" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">48%</text>
+<text x="113" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">&lt;50K</text>
+<rect x="246" y="68.6" width="38" height="231.4" fill="var(--accent)"/>
+<rect x="292" y="102.9" width="38" height="197.1" fill="#d4537e"/>
+<text x="265" y="62.6" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">44%</text>
+<text x="311" y="96.9" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">38%</text>
+<text x="265" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">50–100K</text>
+<rect x="398" y="244.9" width="38" height="55.1" fill="var(--accent)"/>
+<rect x="444" y="250.6" width="38" height="49.4" fill="#d4537e"/>
+<text x="417" y="238.9" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">11%</text>
+<text x="463" y="244.6" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">10%</text>
+<text x="417" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">100–150K</text>
+<rect x="550" y="287.5" width="38" height="12.5" fill="var(--accent)"/>
+<rect x="596" y="290.1" width="38" height="9.9" fill="#d4537e"/>
+<text x="569" y="281.5" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">2%</text>
+<text x="615" y="284.1" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">2%</text>
+<text x="569" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">150–200K</text>
+<rect x="702" y="254.2" width="38" height="45.8" fill="var(--accent)"/>
+<rect x="748" y="288.0" width="38" height="12.0" fill="#d4537e"/>
+<text x="721" y="248.2" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--accent-ink)">9%</text>
+<text x="767" y="282.0" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="#993556">2%</text>
+<text x="721" y="320" text-anchor="middle" font-size="10.5" font-family="var(--mono)" fill="var(--ink)">200K+</text>
+</svg></div>
+    <div class="legend" style="margin-top:4px"><span><i style="background:var(--accent)"></i> доля выручки</span><span><i style="background:#d4537e"></i> доля штук</span><span>сегменты в сум</span></div>
+    <div class="tw"><table class="pl"><thead><tr><th>Ценовой сегмент</th><th class="n">Выручка</th><th class="n">% выручки</th><th class="n">Продажи</th><th class="n">% штук</th></tr></thead><tbody><tr class="lead"><td>&lt; 50 000 (мода объёма)</td><td class="n">24,9M</td><td class="n">33,7%</td><td class="n">600</td><td class="n">48,4%</td></tr><tr><td>50 000–100 000 (ядро выручки)</td><td class="n">32,9M</td><td class="n">44,5%</td><td class="n">469</td><td class="n">37,9%</td></tr><tr><td>100 000–150 000</td><td class="n">7,8M</td><td class="n">10,6%</td><td class="n">118</td><td class="n">9,5%</td></tr><tr><td>150 000–200 000</td><td class="n">1,8M</td><td class="n">2,4%</td><td class="n">23</td><td class="n">1,9%</td></tr><tr><td>200 000+ (спорт/премиум)</td><td class="n">6,5M</td><td class="n">8,8%</td><td class="n">29</td><td class="n">2,3%</td></tr></tbody></table></div>
+    <div class="call"><div class="ct">Что это меняет в решении</div><p style="margin:0;color:var(--muted);font-size:14.5px"><strong>Продавцы:</strong> умеренная концентрация — топ-1 ИП YAKUBOV держит 18%, топ-3 = 32%, остальные ≈ 395 продавцов — 68%. Все крупные — ИП (не фабрики) + пара текстильных MCHJ (I-TRICOT, TAPAZ) + китайские ИП (импорт): рынок смешанный, локального моата почти нет. <strong>Цены:</strong> продажи концентрируются в дешёвом — <strong>86% штук и 78% выручки ниже ₩100K</strong>, мода 48% штук в бэнде <₩50K (капкан фикс-сборов). Здоровая маржа — только в спорт/премиум ₩100K+, где объёма мало. Классический конфликт «объём и маржа не пересекаются».</p></div>
+  </section>
+<section><h2>Пять находок для решения</h2><div class="finds"><div class="find"><div class="fn">01</div><div><div class="ft">Рядом лежит ниша в 7,6× крупнее</div><p>Целевая «леггинсы-лосины» — $6,2k/мес; соседняя <a class="src" href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">«спортивные леггинсы»</a> — <strong>$46,9k/мес (560,5M)</strong>. Это разный товар (casual/домашние лосины vs спорт), но если цель — леггинсы как категория, деньги и рост — в спортивных. Рекомендация: прогнать спортивные леггинсы отдельным полным разбором.</p></div></div><div class="find"><div class="fn">02</div><div><div class="ft">Зимний товар с гигантским январским пиком</div><p>Январь — 237,5M против летнего пола ~70M (×3,2). Ниша сжимается с весны к лету, оборот раздувается до 234 дней. Это <strong>сезонное окно</strong>: капитал вне зимы стоит. Запуск имеет смысл разгонять к окт–дек под тёплые/утеплённые лосины.</p></div></div><div class="find"><div class="fn">03</div><div><div class="ft">Растёт +38% г/г — но 30-дн окно это скрывает</div><p>Июнь '25 50,5M → '26 69,9M (<strong>+38%</strong>), при том что 30-дневное «−12%» — сезонный сход с весеннего пика. YoY переворачивает вывод о тренде: ниша расширяется, а не падает. Вход не против тренда.</p></div></div><div class="find"><div class="fn">04</div><div><div class="ft">Дешёвый commodity — капкан на низком чеке</div><p>48% штук в бэнде <₩50K, 86% штук ниже ₩100K. На моде ₩42K маржа ~<strong>10%</strong> (фикс-сборы Uzum съедают низкий чек). Здоровые <strong>29%</strong> — только в спорт/бесшовных ₩100K+, но там объёма мало. Строить карточку в верхнем ценовом тире, не в гонке ₩42K.</p></div></div><div class="find"><div class="fn">05</div><div><div class="ft">Молодые лидеры + открытый узбекский ключ</div><p>Топ-карточки — 50–76 дней на Uzum, без review-моата; свежие растут +165…+214%. Нативный ключ <strong>«lasinalar» (лосины, узб.) — коэфф. спроса 20</strong> (спрос выше предложения), язык — узбекская латиница. Стратегия: серия карточек в верх под узбекские ключи, не сдвиг лидера.</p></div></div></div></section>
+<section><h2>Юнит-экономика · на 1 единицу</h2>
+    <h3>Спорт/бесшовные 100K против «Commodity 45K»</h3>
+    <p>Слева — рекомендуемый вариант (спортивные/бесшовные лосины ₩100K = тир, где живёт здоровая маржа, landed ~30K при трикотаже). Справа — дешёвый commodity ₩45K (реальная мода ниши). Обе при целевом ДРР 15%. Логистика меньше пижам (лосины лёгкие/компактные), возврат текстиля ~10%.</p>
+    <div class="tw"><table class="pl"><thead><tr><th>Статья</th><th class="n">Спорт/бесшовные 100K</th><th class="n">Commodity 45K</th></tr></thead><tbody><tr><td>Цена продажи (ASP)</td><td class="n">100 000</td><td class="n">45 000</td></tr><tr><td>Себестоимость landed</td><td class="n">-30 000</td><td class="n">-15 000</td></tr><tr><td>Комиссия Uzum</td><td class="n">-15 000</td><td class="n">-6 750</td></tr><tr><td>Логистика Uzum</td><td class="n">-7 000</td><td class="n">-7 000</td></tr><tr><td>Упаковка + хранение</td><td class="n">-2 200</td><td class="n">-2 200</td></tr><tr><td>Вывод + резерв возврата</td><td class="n">-1 800</td><td class="n">-1 250</td></tr><tr><td>Реклама (ДРР)</td><td class="n">-15 000</td><td class="n">-6 750</td></tr><tr><td><strong>Чистая прибыль / ед.</strong></td><td class="n pos">29 000 <span class="pct">29,0%</span></td><td class="n">6 050 <span class="pct">13,4%</span></td></tr><tr><td>ROI на закупку</td><td class="n pos">96,7%</td><td class="n">40,3%</td></tr><tr><td>Порог безубыт. ДРР</td><td class="n">44,0%</td><td class="n">28,4%</td></tr></tbody></table></div>
+    <p style="margin-top:14px">Контраст решает: спорт-тир ₩100K даёт <strong>здоровую маржу ~29%</strong>, а дешёвый commodity ₩45K — тонкие ~13%, которые дорогая реклама уводит в минус. При этом объём ниши сидит именно в дешёвом сегменте — поэтому целевая ниша это ловушка «объём есть, маржи нет», и осмысленный вход — только в верхний тир либо в соседние спортивные леггинсы.</p>
+    <h3 style="margin-top:30px">Калькулятор — покрутите допущения</h3>
+    <div class="calc"><div class="calc-grid">
+      <div class="inputs">
+        <div class="field"><label for="asp">Цена продажи (ASP)</label><div><input id="asp" class="num" type="number" value="100000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="land">Себестоимость landed</label><div><input id="land" class="num" type="number" value="30000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="comm">Комиссия Uzum</label><div><input id="comm" class="num" type="number" value="15"><span class="unit"> %</span></div></div>
+        <div class="field"><label for="logi">Логистика Uzum</label><div><input id="logi" class="num" type="number" value="7000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="drr">ДРР (реклама)</label><div><input id="drr" class="num" type="number" value="15"><span class="unit"> %</span></div></div>
+      </div>
+      <div class="outs">
+        <div class="out hero"><span class="ol">Чистая прибыль / ед.</span><span class="ov" id="o_net">—</span></div>
+        <div class="out"><span class="ol">Чистая маржа</span><span class="ov" id="o_mar">—</span></div>
+        <div class="out"><span class="ol">ROI на закупку</span><span class="ov" id="o_roi">—</span></div>
+        <div class="out"><span class="ol">Порог безубыт. ДРР</span><span class="ov" id="o_be">—</span></div>
+      </div>
+    </div>
+    <p class="calc-note">Фиксировано: упаковка 1 500 + хранение 700 + вывод 1% от ASP + резерв возврата 10% × 8 000 сум. Прибыль в $ — по курсу 11 950. Зелёный ≥ 20% маржи · жёлтый 10–20% · красный &lt; 10%.</p>
+    </div>
+    <h3 style="margin-top:30px">Чувствительность маржи · ASP 100 000</h3>
+    <p>Ключевая неопределённость — landed (импорт Китай vs локальный трикотаж) и ДРР. Ячейки — чистая маржа при разных комбинациях для спорт-тира ₩100K.</p>
+    <div class="tw"><table class="heat"><thead><tr><th>landed ↓ / ДРР →</th><th class="n">10%</th><th class="n">15%</th><th class="n">20%</th><th class="n">25%</th></tr></thead><tbody><tr><td>20 000</td><td class="c hg">44,0</td><td class="c hg">39,0</td><td class="c hg">34,0</td><td class="c hg">29,0</td></tr><tr><td>30 000 <span class="pct">база</span></td><td class="c hg">34,0</td><td class="c hg">29,0</td><td class="c hg">24,0</td><td class="c ha">19,0</td></tr><tr><td>40 000</td><td class="c hg">24,0</td><td class="c ha">19,0</td><td class="c ha">14,0</td><td class="c hr">9,0</td></tr><tr><td>50 000</td><td class="c ha">14,0</td><td class="c hr">9,0</td><td class="c hr">4,0</td><td class="c hr">-1,0</td></tr></tbody></table></div>
+    <div class="legend"><span><i style="background:var(--good)"></i> ≥ 20% — здоровая</span><span><i style="background:var(--warn)"></i> 10–20% — терпимо</span><span><i style="background:var(--bad)"></i> &lt; 10% — не заходить</span></div>
+    <p style="margin-top:14px;font-size:13px;color:var(--faint)">Вывод: спорт-тир держит зелёную зону, пока landed ≤ 40 000 и ДРР ≤ 20% — комфортный запас. Дешёвый commodity-тир (₩42–50K) в этой сетке был бы почти сплошь жёлто-красным независимо от landed — низкий чек не оставляет места фикс-сборам.</p>
+  </section>
+<section><h2>Тест одного SKU · как это выглядит в деньгах</h2>
+    <div class="tw"><table class="pl"><thead><tr><th>Параметр</th><th class="n">Значение</th></tr></thead><tbody><tr><td>Первая партия</td><td class="n">300 ед.</td></tr><tr><td>Закупка (landed 30 000)</td><td class="n">9,00M сум · ≈ $753</td></tr><tr><td>Прибыль с единицы (ДРР 15%)</td><td class="n pos">29 000 сум</td></tr><tr><td>Скорость продаж (допущение)</td><td class="n">≈ 120 ед. / мес</td></tr><tr><td>Окупаемость партии</td><td class="n">≈ 153 ед.</td></tr><tr><td>Прибыль за цикл</td><td class="n pos">8,70M сум · ≈ $728</td></tr></tbody></table></div>
+    <div class="call"><div class="ct">Как ложится в бюджет</div><p style="margin:0;color:var(--muted);font-size:14.5px">Партия 300 ед. спорт-лосин ₩100K ≈ $750 оборотного капитала. Ниша по размеру тянет максимум на <strong>1–2 SKU точечно под зимнее окно</strong> — не на полноценную круглогодичную ставку. Держать 30–40% бюджета под дозаказ победителя к пику (окт–дек). Если нужен масштаб — переносить бюджет в соседние спортивные леггинсы ($46,9k).</p></div>
+  </section>
+<section><h2>Что дальше</h2><ul><li><strong>Развилка по цели:</strong> если интересны леггинсы как товар — прогнать полный разбор соседней ниши «спортивные леггинсы» ($46,9k, в 7,6× крупнее целевой).</li><li>Зафиксировать канал закупки: импорт Китай vs локальный трикотаж (Узбекистан) — от этого landed и вся правая колонка чувствительности.</li><li>Если заходить в целевую — строить карточку в <strong>спорт/бесшовном тире ₩100K+</strong>, не в дешёвой гонке ₩42K.</li><li>Собрать карточку под <strong>узбекские ключи</strong> (lasinalar, коэфф. спроса 20) — открытая полоса, где incumbent-ключа нет.</li><li>Спланировать разгон к зимнему пику (окт–дек) под утеплённые/спортивные лосины; вне сезона в объём не входить.</li></ul></section>
+<section><h2>Источники · провалиться в аналитику</h2>
+    <div class="srclist"><div class="srcrow"><div class="sl">Метрики ниши (ёмкость, оборот, продавцы, помесячно, YoY)<small>ZoomSelling → Ниши · фильтр: женская → брюки → леггинсы и лосины</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">открыть ↗</a></div><div class="srcrow"><div class="sl">Ценовые сегменты<small>ZoomSelling → Ценовая сегментация · Одежда → леггинсы и лосины</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_g4o1a65bfd">открыть ↗</a></div><div class="srcrow"><div class="sl">Распределение по продавцам (доли, топ-3)<small>ZoomSelling → Магазины и селлеры → Селлеры</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_usw9zoa0cd">открыть ↗</a></div><div class="srcrow"><div class="sl">Топ-карточки (выручка, отзывы, возраст, остаток)<small>ZoomSelling → Подбор товаров → по карточкам</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_it28tcl3pd">открыть ↗</a></div><div class="srcrow"><div class="sl">SEO: топ-ключи ниши, коэфф. спроса, язык<small>ZoomSelling → SEO → TOP-ключи · фильтр ниши</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_z04lrcojsd">открыть ↗</a></div><div class="srcrow"><div class="sl">Витрина «лосины женские» на Uzum<small>Uzum Market · листинг карточек</small></div><a href="https://uzum.uz/ru/search?query=%D0%BB%D0%BE%D1%81%D0%B8%D0%BD%D1%8B%20%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B5">открыть ↗</a></div></div>
+    <p class="foot">Ссылки ZoomSelling открываются под вашим Google-аккаунтом (доступ Seller+). Фильтр ниши — контрол «поиск ниш» (Одежда → женская → брюки → леггинсы и лосины). Допущения юнит-экономики: комиссия и тариф логистики Uzum — ориентировочные (полосы 12–20% и 6 000–9 000 сум), уточняются в кабинете; landed принят для трикотажа и требует проверки против локального пошива; резерв возврата (~10%) — оценка. Момент лидера (окна 30 дн) — оценка из реального %роста +165% (плагин по карточке не снимался). Снимок данных: 14.07.2026, период 30 дней (динамика — 6 мес + YoY-якоря).</p>
+  </section>
+<section style="border-bottom:none;padding-bottom:8px"><h2>Сборка · модель · статус</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:22px">
+      <div class="call" style="margin-top:0"><div class="ct">Собрано агентной системой</div><p style="margin:0;font-family:var(--mono);font-size:14px;color:var(--ink)">Constantin_Project4_Uzum_AgenticV1.1</p></div>
+      <div class="call" style="margin-top:0"><div class="ct">Модель</div><p style="margin:0;font-family:var(--mono);font-size:14px;color:var(--ink)">Opus 4.8</p></div>
+    </div>
+    <div class="ct" style="margin-bottom:12px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Открытые вопросы — на утверждение</div>
+    <div style="display:flex;flex-direction:column;gap:11px"><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Развилка: целевые casual-лосины vs соседние спортивные леггинсы (×7,6)</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Утвердить фин-модель (landed / комиссия / логистика / возврат)</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Выбрать канал закупки: локальный трикотаж vs импорт</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Подтвердить сезонную стратегию (окно окт–дек)</span></div></div>
+  </section>
+</div></div>
+<script>
+(function(){
+  var ids=["asp","land","comm","logi","drr"];
+  function fmt(n){return Math.round(n).toLocaleString("ru-RU").replace(/,/g," ");}
+  function col(el,m){el.style.color = m>=20?"var(--good)":m>=10?"var(--warn)":"var(--bad)";}
+  function calc(){
+    var ASP=+document.getElementById("asp").value||0;
+    var L=+document.getElementById("land").value||0;
+    var comm=(+document.getElementById("comm").value||0)/100;
+    var logi=+document.getElementById("logi").value||0;
+    var drr=(+document.getElementById("drr").value||0)/100;
+    var pack=1500, stor=700, wd=ASP*0.01, ret=0.1*8000;
+    var costsNoAds = L + ASP*comm + logi + pack + stor + wd + ret;
+    var beforeAds = ASP - costsNoAds;
+    var net = beforeAds - ASP*drr;
+    var margin = ASP>0 ? net/ASP*100 : 0;
+    var roi = L>0 ? net/L*100 : 0;
+    var beDrr = ASP>0 ? beforeAds/ASP*100 : 0;
+    var usd = net/11950;
+    var netEl=document.getElementById("o_net"), marEl=document.getElementById("o_mar");
+    netEl.textContent = fmt(net)+" сум  ($"+usd.toFixed(2)+")";
+    marEl.textContent = margin.toFixed(1)+"%";
+    document.getElementById("o_roi").textContent = roi.toFixed(1)+"%";
+    document.getElementById("o_be").textContent = beDrr.toFixed(1)+"%";
+    col(netEl,margin); col(marEl,margin);
+  }
+  ids.forEach(function(id){var e=document.getElementById(id); if(e){e.addEventListener("input",calc);}});
+  calc();
+})();
+</script>
+</body></html>
